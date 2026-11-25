@@ -15,15 +15,33 @@
     "cv": "/cv/hafidz-fadillah-cv.pdf",
     "email": "hafidzfadillah23@gmail.com",
     "socials": [
-      { "label": "GitHub", "href": "https://github.com/hafidzfadillah" },
-      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/hfidzfadillah" }
+      {
+        "label": "GitHub",
+        "href": "https://github.com/hafidzfadillah"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/hfidzfadillah"
+      }
     ]
   },
   "nav": [
-    { "label": "Work", "href": "#work" },
-    { "label": "Experience", "href": "#experience" },
-    { "label": "Skills", "href": "#skills" },
-    { "label": "Contact", "href": "#contact" }
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
   ],
   "projects": [
     {
@@ -37,10 +55,21 @@
         "Continued and finished the MVP in a team of six engineers.",
         "Handled features, bugs and servers (Docker, Nginx, CI/CD).",
         "Rebuilt the whole environment after a hosting outage.",
-        "Added automated DB backups, Portainer and documentation."
+        "Added automated DB backups, monitoring and documentation."
       ],
-      "stack": ["Remix", "Go", "Docker", "Nginx", "CI/CD"],
-      "links": [{ "label": "binabola.id", "href": "https://binabola.id" }],
+      "stack": [
+        "Remix",
+        "Go",
+        "Docker",
+        "Nginx",
+        "CI/CD"
+      ],
+      "links": [
+        {
+          "label": "binabola.id",
+          "href": "https://binabola.id"
+        }
+      ],
       "image": {
         "src": "/images/binabola.png",
         "alt": "BinaBola app screens on mobile phones",
@@ -63,15 +92,29 @@
         "Split a large class mixing UI and logic into an MVVM structure.",
         "Implemented attendance with a face recognition API and time-manipulation detection."
       ],
-      "stack": ["Flutter", "Next.js", "Golang", "Laravel"]
+      "stack": [
+        "Flutter",
+        "Next.js",
+        "Golang",
+        "Laravel"
+      ]
     },
     {
       "id": "pancasona",
       "title": "Pancasona Tata Nusa",
       "label": "Company profile · 2026",
-      "summary": ["Company profile website built with Next.js and server-side rendering."],
-      "stack": ["Next.js"],
-      "links": [{ "label": "pancasonatatanusa.id", "href": "https://www.pancasonatatanusa.id/" }]
+      "summary": [
+        "Company profile website built with Next.js and server-side rendering."
+      ],
+      "stack": [
+        "Next.js"
+      ],
+      "links": [
+        {
+          "label": "pancasonatatanusa.id",
+          "href": "https://www.pancasonatatanusa.id/"
+        }
+      ]
     },
     {
       "id": "yamaha",
@@ -80,8 +123,14 @@
       "summary": [
         "Motorcycle e-catalogue app for a Japanese motorbike brand project, built with FlutterFlow in an Agile/Scrum team."
       ],
-      "highlights": ["Interactive product display.", "Spec comparison.", "Offline mode"],
-      "stack": ["FlutterFlow"],
+      "highlights": [
+        "Interactive product display.",
+        "Spec comparison.",
+        "Offline mode"
+      ],
+      "stack": [
+        "FlutterFlow"
+      ],
       "links": [
         {
           "label": "Play Store",
@@ -93,20 +142,37 @@
       "id": "fitlife",
       "title": "FitLife",
       "label": "Competition project · 2023",
-      "summary": ["Lifestyle app with gamification, food detection and classification, and an AI chatbot."],
+      "summary": [
+        "Lifestyle app with gamification, food detection and classification, and an AI chatbot."
+      ],
       "highlights": [
         "2nd Best Team, Mobile App category, IIT Competition by Intermedia Universitas Amikom Purwokerto (October 2023)."
       ],
-      "stack": ["Flutter", "Laravel"],
-      "image": { "src": "/images/fitlife.png", "alt": "FitLife app screens", "width": 960, "height": 540 }
+      "stack": [
+        "Flutter",
+        "Laravel"
+      ],
+      "image": {
+        "src": "/images/fitlife.png",
+        "alt": "FitLife app screens",
+        "width": 960,
+        "height": 540
+      }
     },
     {
       "id": "yt-sentiment",
       "title": "YouTube Sentiment Analysis",
       "label": "College project",
-      "summary": ["Sentiment analysis project on YouTube data."],
+      "summary": [
+        "Sentiment analysis project on YouTube data."
+      ],
       "stack": [],
-      "links": [{ "label": "GitHub repo", "href": "https://github.com/hafidzfadillah/yt-sentiment" }],
+      "links": [
+        {
+          "label": "GitHub repo",
+          "href": "https://github.com/hafidzfadillah/yt-sentiment"
+        }
+      ],
       "small": true
     }
   ],
@@ -115,13 +181,17 @@
       "title": "Mobile & Frontend Developer",
       "company": "PT Akselerasi Informasi Indonesia",
       "period": "May 2025 — Nov 2026",
-      "notes": ["Freelance May – Aug 2025, contract since Aug 2025."]
+      "notes": [
+        "Freelance May – Aug 2025, contract since Aug 2025."
+      ]
     },
     {
       "title": "Co-founder & Full Stack Engineer",
       "company": "BinaBola",
       "period": "Late 2024 — Present",
-      "notes": ["Full time until Feb 2025, part time since Mar 2025."]
+      "notes": [
+        "Full time until Feb 2025, part time since Mar 2025."
+      ]
     },
     {
       "title": "Mobile Engineer (Intern)",
@@ -146,10 +216,42 @@
     }
   ],
   "skills": [
-    { "group": "Mobile", "items": ["Flutter / Dart", "Android (Kotlin / Java)", "FlutterFlow"] },
-    { "group": "Web", "items": ["Next.js", "Remix", "TypeScript / JavaScript", "Laravel"] },
-    { "group": "Backend & data", "items": ["Go", "Prisma ORM", "MySQL", "Firebase", "REST API"] },
-    { "group": "DevOps", "items": ["Docker", "Nginx", "CI/CD", "Git"] }
+    {
+      "group": "Mobile",
+      "items": [
+        "Flutter / Dart",
+        "Android (Kotlin / Java)",
+        "FlutterFlow"
+      ]
+    },
+    {
+      "group": "Web",
+      "items": [
+        "Next.js",
+        "Remix",
+        "TypeScript / JavaScript",
+        "Laravel"
+      ]
+    },
+    {
+      "group": "Backend & data",
+      "items": [
+        "Go",
+        "Prisma ORM",
+        "MySQL",
+        "Firebase",
+        "REST API"
+      ]
+    },
+    {
+      "group": "DevOps",
+      "items": [
+        "Docker",
+        "Nginx",
+        "CI/CD",
+        "Git"
+      ]
+    }
   ],
   "recognition": [
     {
@@ -169,8 +271,17 @@
     }
   ],
   "certifications": [
-    { "title": "Android Intermediate", "issuer": "Dicoding" },
-    { "title": "Dasar AI", "issuer": "Dicoding" },
-    { "title": "Machine Learning untuk Android", "issuer": "Dicoding" }
+    {
+      "title": "Android Intermediate",
+      "issuer": "Dicoding"
+    },
+    {
+      "title": "Dasar AI",
+      "issuer": "Dicoding"
+    },
+    {
+      "title": "Machine Learning untuk Android",
+      "issuer": "Dicoding"
+    }
   ]
 }
