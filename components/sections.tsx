@@ -46,11 +46,11 @@ export function Work() {
 
 export function Experience() {
   return (
-    <Section id="experience" eyebrow={`${site.experience} · 2020 — Present`} title="Experience">
+    <Section id="experience" eyebrow={`${site.experience} · 2020 - Present`} title="Experience">
       <Split
         statement={
           <>
-            <p className={statementClass}>Started on Android and Flutter, shipping live products. Now also web and backend.</p>
+            <p className={statementClass}>I spent three years on live bill-payment apps in Android and Flutter. Now I also build web and backend.</p>
             <a href={site.cv} download className="pill mt-6">
               Download CV <ArrowDown aria-hidden className="h-4 w-4" />
             </a>
@@ -79,7 +79,7 @@ export function Experience() {
 export function Skills() {
   return (
     <Section id="skills" eyebrow="Toolbox" title="Skills">
-      <Split statement={<p className={statementClass}>Mobile first, with the web, backend and server work to ship end to end.</p>}>
+      <Split statement={<p className={statementClass}>Mobile first. I also build the web app, the API and the server setup around it.</p>}>
         <div className="grid gap-6 sm:grid-cols-2">
           {skills.map((g) => (
             <div key={g.group} data-reveal className="card p-6">
@@ -132,8 +132,7 @@ export function Contact() {
       <Split
         statement={
           <p className={statementClass}>
-            Have a project that needs shipping, or a live system that needs to be stable? Recruiters and clients: email me
-            or grab the CV.
+            Have a live app that needs to be stable, or a role to fill? Email me a few lines about it, or download the CV.
           </p>
         }
       >

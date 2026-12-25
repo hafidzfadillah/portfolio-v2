@@ -4,7 +4,7 @@ import { Links, ProjectDetail, Stack } from "@/components/project-detail"
 import type { Project } from "@/content/site"
 
 export function ProjectCard({ project }: { project: Project }) {
-  const { title, label, summary, stack, links, image, featured, small, current } = project
+  const { title, label, summary, stack, links, image, featured, current } = project
 
   const visual = image ? (
     <Image
@@ -15,7 +15,7 @@ export function ProjectCard({ project }: { project: Project }) {
       sizes={featured ? "(min-width: 1024px) 680px, 100vw" : "(min-width: 768px) 560px, 100vw"}
       className="h-auto w-full rounded-frame border border-hairline"
     />
-  ) : small ? null : (
+  ) : (
     // No screenshot (client confidentiality or not yet available): a typographic composition instead.
     <div aria-hidden className="flex aspect-[16/9] flex-col justify-between overflow-hidden rounded-frame bg-sunken p-5 [container-type:inline-size]">
       <span className="label">{stack.join(" · ")}</span>
@@ -25,11 +25,10 @@ export function ProjectCard({ project }: { project: Project }) {
   )
 
   return (
-    // Reveal on the wrapper so its transition doesn't fight the card's hover transition.
-    <div data-reveal className={featured ? "md:col-span-2" : undefined}>
     <article
-      className={`card flex h-full flex-col gap-6 p-6 transition-transform duration-200 ease-[var(--ease-out)] hover:-translate-y-0.5 md:p-8 ${
-        featured ? "lg:grid lg:grid-cols-[1.5fr_1fr] lg:items-center lg:gap-10" : ""
+      data-reveal
+      className={`card flex flex-col gap-6 p-6 md:p-8 ${
+        featured ? "md:col-span-2 lg:grid lg:grid-cols-[1.5fr_1fr] lg:items-center lg:gap-10" : ""
       }`}
     >
       {visual}
@@ -38,7 +37,7 @@ export function ProjectCard({ project }: { project: Project }) {
           {current && <span className="status-dot" aria-hidden />}
           {label}
         </p>
-        <h3 className={`font-semibold tracking-[-0.02em] text-ink ${small ? "text-xl" : "text-2xl md:text-[28px]"}`}>
+        <h3 className="text-2xl font-semibold tracking-[-0.02em] text-ink md:text-[28px]">
           {title}
         </h3>
         {summary.map((p) => (
@@ -59,6 +58,5 @@ export function ProjectCard({ project }: { project: Project }) {
         )}
       </div>
     </article>
-    </div>
   )
 }

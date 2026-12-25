@@ -1,30 +1,24 @@
-# Personal portfolio website
+# hafidz.dev
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+Portfolio of Hafidz Fadillah. One static page built with Next.js and Tailwind CSS, hosted on Vercel: <https://hafidz.dev>
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/hafidzfadillahs-projects/v0-personal-portfolio-website)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/A5KhLgw0Saf)
+## Run locally
 
-## Overview
+```sh
+pnpm install
+pnpm dev
+```
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+Before pushing: `pnpm lint && pnpm build`.
 
-## Deployment
+## Edit
 
-Your project is live at:
+- Text, projects and links: `content/site.ts`
+- CV: replace `public/cv/hafidz-fadillah-cv.pdf` (same filename)
+- Colors and other design tokens: `app/globals.css`
+- Share image and icons: `app/opengraph-image.jpg`, `app/icon.png`, `app/apple-icon.png`
 
-**[https://vercel.com/hafidzfadillahs-projects/v0-personal-portfolio-website](https://vercel.com/hafidzfadillahs-projects/v0-personal-portfolio-website)**
+## Environment variables (optional)
 
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.dev/chat/projects/A5KhLgw0Saf](https://v0.dev/chat/projects/A5KhLgw0Saf)**
-
-## How It Works
-
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+- `NEXT_PUBLIC_SITE_URL`: canonical URL, defaults to `https://hafidz.dev`
+- `NEXT_PUBLIC_GA_ID`: Google Analytics 4 ID; analytics stays off when unset

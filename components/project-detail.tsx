@@ -20,7 +20,7 @@ export function Links({ items }: { items?: Link[] }) {
   return (
     <div className="flex flex-wrap gap-2">
       {items.map((l) => (
-        <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="pill min-h-10 px-4 text-sm">
+        <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="pill px-4 text-sm">
           {l.label} <ArrowUpRight aria-hidden className="h-4 w-4" />
           <span className="sr-only">(opens in a new tab)</span>
         </a>
