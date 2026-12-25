@@ -13,8 +13,8 @@ Before pushing: `pnpm lint && pnpm build`.
 
 ## Edit
 
-- Text, projects and links: `content/site.ts`
-- CV: replace `public/cv/hafidz-fadillah-cv.pdf` (same filename)
+- Text, projects and links: `/admin`, or `content/site.json` directly
+- CV: upload it in `/admin`, or replace `public/cv/cv-hafidz-fadillah.pdf` (same filename)
 - Colors and other design tokens: `app/globals.css`
 - Share image and icons: `app/opengraph-image.jpg`, `app/icon.png`, `app/apple-icon.png`
 
