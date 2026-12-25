@@ -1,5 +1,5 @@
 // Types + typed exports over content/site.json. Edit copy in /admin (or the JSON), not in components.
-// Rule: no numbers, metrics, claims or technologies that aren't in the brief.
+// Rule: every number, claim and technology must trace to the CV, the brief, commit history or a public product page.
 import data from "./site.json"
 
 export type Link = { label: string; href: string }
@@ -11,15 +11,14 @@ export type Project = {
   label: string
   /** Short copy shown on the card. */
   summary: string[]
-  /** Extra points shown only in the detail view. Projects without highlights get no "Details" button. */
-  highlights?: string[]
+  /** Extra points, grouped under a heading, shown only in the detail view. Projects without highlights get no "Details" button. */
+  highlights?: { heading: string; items: string[] }[]
   stack: string[]
   links?: Link[]
-  /** Screenshot. Omit for client work (NDA) — the card renders a typographic composition instead. */
+  /** Screenshot. Omit for client work (NDA): the card renders a typographic composition instead. */
   image?: { src: string; alt: string; width: number; height: number }
   featured?: boolean
-  small?: boolean
-  /** Ongoing — shows the green status dot. */
+  /** Ongoing: shows the green status dot. */
   current?: boolean
 }
 

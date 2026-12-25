@@ -17,12 +17,12 @@ const PROJECT: Obj = {
   links: [],
   image: { src: "", alt: "", width: 960, height: 540 },
   featured: false,
-  small: false,
   current: false,
 }
 // New-item templates, by field name. Anything else is a plain string.
 const TEMPLATES: Record<string, J> = {
   projects: PROJECT,
+  highlights: { heading: "", items: [] },
   links: LINK,
   nav: LINK,
   socials: LINK,
@@ -32,7 +32,7 @@ const TEMPLATES: Record<string, J> = {
   certifications: { title: "", issuer: "" },
 }
 
-const OPTIONAL = ["highlights", "links", "image", "featured", "small", "current"]
+const OPTIONAL = ["highlights", "links", "image", "featured", "current"]
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v))
 

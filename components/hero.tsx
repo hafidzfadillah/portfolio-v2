@@ -32,7 +32,7 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#contact" className="pill">
-              Contact me
+              Contact
             </a>
             <a href={site.cv} download className="pill">
               Download CV <ArrowDown aria-hidden className="h-4 w-4" />

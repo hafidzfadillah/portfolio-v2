@@ -20,7 +20,7 @@ export function Links({ items }: { items?: Link[] }) {
   return (
     <div className="flex flex-wrap gap-2">
       {items.map((l) => (
-        <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="pill min-h-10 px-4 text-sm">
+        <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="pill px-4 text-sm">
           {l.label} <ArrowUpRight aria-hidden className="h-4 w-4" />
           <span className="sr-only">(opens in a new tab)</span>
         </a>
@@ -54,11 +54,11 @@ export function ProjectDetail({ project }: { project: Project }) {
           {p}
         </p>
       ))}
-      {highlights && (
-        <div className="border-t border-hairline pt-5">
-          <h3 className="label">Highlights</h3>
+      {highlights?.map(({ heading, items }) => (
+        <div key={heading} className="border-t border-hairline pt-5">
+          <h3 className="label">{heading}</h3>
           <ul className="mt-3 flex flex-col gap-2">
-            {highlights.map((h) => (
+            {items.map((h) => (
               <li key={h} className="flex gap-3 text-[15px] leading-relaxed">
                 <span className="mt-[11px] h-1 w-1 shrink-0 rounded-full bg-muted" aria-hidden />
                 {h}
@@ -66,7 +66,7 @@ export function ProjectDetail({ project }: { project: Project }) {
             ))}
           </ul>
         </div>
-      )}
+      ))}
       <Stack items={stack} />
       <Links items={links} />
     </article>

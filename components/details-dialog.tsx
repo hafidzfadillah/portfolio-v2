@@ -14,7 +14,7 @@ export function DetailsDialog({ label, title, children }: { label: string; title
         type="button"
         aria-haspopup="dialog"
         onClick={() => ref.current?.showModal()}
-        className="pill min-h-10 px-4 text-sm"
+        className="pill px-4 text-sm"
       >
         {label}
         <span className="sr-only">: {title}</span>
@@ -32,7 +32,7 @@ export function DetailsDialog({ label, title, children }: { label: string; title
             type="button"
             onClick={() => ref.current?.close()}
             aria-label="Close"
-            className="pill mr-4 mt-4 min-h-10 w-10 border-hairline bg-surface px-0"
+            className="pill mr-4 mt-4 w-11 border-hairline bg-surface px-0"
           >
             <X aria-hidden className="h-4 w-4" />
           </button>

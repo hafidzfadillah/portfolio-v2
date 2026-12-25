@@ -129,6 +129,7 @@
 .details-dialog:not([open]) {
   opacity: 0;
   transform: scale(0.97);
+  transition-duration: 140ms;
 }
 @starting-style {
   .details-dialog[open] {
