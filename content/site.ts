@@ -1,5 +1,5 @@
 // Single source of truth for all copy on the site. Edit text here, not in components.
-// Rule: every number, claim and technology must trace to the CV, the brief or a public product page.
+// Rule: every number, claim and technology must trace to the CV, the brief, commit history or a public product page.
 
 export type Link = { label: string; href: string }
 
@@ -10,8 +10,8 @@ export type Project = {
   label: string
   /** Short copy shown on the card. */
   summary: string[]
-  /** Extra points shown only in the detail view. Projects without highlights get no "Details" button. */
-  highlights?: string[]
+  /** Extra points, grouped under a heading, shown only in the detail view. Projects without highlights get no "Details" button. */
+  highlights?: { heading: string; items: string[] }[]
   stack: string[]
   links?: Link[]
   /** Screenshot. Omit for client work (NDA): the card renders a typographic composition instead. */
@@ -60,11 +60,18 @@ export const projects: Project[] = [
     label: "Co-founder · 2024 - Present",
     summary: [
       "BinaBola turns football and futsal match video into stats within 24 hours, and its AI cameras record sessions at partner venues. Used at Unileague, Piala Futsal by.U and Papua Football Academy.",
-      "I helped finish the MVP in a team of six engineers. After a hosting outage, I rebuilt the whole environment and added automated database backups.",
+      "I helped finish the MVP and now build features across the Go backend, the internal CMS and the public site.",
     ],
     highlights: [
-      "Handled features, bugs and servers (Docker, Nginx, CI/CD).",
-      "Added Portainer and documentation.",
+      {
+        heading: "Highlights",
+        items: [
+          "Built the shared annotation workspace, where several operators tag the same match. Each save is checked against the latest revision, so operators don't overwrite each other.",
+          "Added futsal next to football in the backend, CMS and public site: match clock, fouls, substitutions, shootouts and live capture at the venue.",
+          "Set up blue-green deploys for the backend, CMS and public site. Traffic moves to a new version only after it passes a health check.",
+          "Built self-service signup, a trial and online billing for the academy management app.",
+        ],
+      },
     ],
     stack: ["Remix", "Go", "Docker", "Nginx", "CI/CD"],
     links: [{ label: "binabola.id", href: "https://binabola.id" }],
@@ -75,17 +82,36 @@ export const projects: Project[] = [
   {
     id: "akoja",
     title: "Akoja ERP",
-    label: "PT Akselerasi Informasi Indonesia · 2025 - 2026",
+    label: "PT Akselerasi Informasi Indonesia · 2025 - Present",
     summary: [
       "An ERP that moves several divisions off manual processes, with a Flutter app and a Next.js web app.",
-      "I reworked mobile drafts so they auto-save, work offline and sync when the connection returns.",
+      "I reworked mobile drafts so they auto-save to the server, or to the phone when there is no connection.",
+      "My role is mobile and frontend. From there I also build features through the Go and Laravel services behind both apps.",
     ],
     highlights: [
-      "Built modules for several divisions.",
-      "Split a large class mixing UI and logic into an MVVM structure.",
-      "Implemented attendance with a face recognition API and time-manipulation detection.",
+      {
+        heading: "Mobile & frontend",
+        items: [
+          "Made attendance survive a bad connection: a failed submission stays on the phone, photo included, and is retried.",
+          "Added a clock-in check that compares the phone's clock with network time.",
+          "Cut Google Maps requests on the work order screen: one route call instead of separate route and distance calls, and no new route until the technician has moved 250 m and 3 minutes have passed.",
+          "Moved logic out of the large CRM, notification and helpdesk screens into view models (MVVM).",
+          "Reduced the JavaScript shared by every web page from 331 kB to 190 kB on first load.",
+          "Added a spreadsheet editor to the finance pages, with autosave, conflict handling and Excel import and export.",
+        ],
+      },
+      {
+        heading: "Full-stack reach",
+        items: [
+          "Live technician tracking in Flutter, Go and Next.js. The phone queues locations while offline, and the web dashboard shows who is on the way on a live map.",
+          "Fiber device setup from the technician's phone, in Flutter and Go: find the device, check its signal power and configure it on site.",
+          "Cashout payments in Next.js and Go, with transfer proofs, PDF merging and an estimated payment date.",
+          "Employee transfer, resignation and layoff flows in Next.js and Laravel, with checks before an exit becomes final.",
+        ],
+      },
     ],
     stack: ["Flutter", "Next.js", "Golang", "Laravel"],
+    current: true,
   },
   {
     id: "pancasona",
@@ -122,8 +148,8 @@ export const experience: Role[] = [
   {
     title: "Mobile & Frontend Developer",
     company: "PT Akselerasi Informasi Indonesia",
-    period: "May 2025 - Nov 2026",
-    notes: ["Freelance May to Aug 2025, then contract. Built Akoja ERP modules in Flutter and Next.js."],
+    period: "May 2025 - Present",
+    notes: ["Freelance May to Aug 2025, then contract. Built Akoja ERP modules in Flutter and Next.js, then extended into its Go and Laravel services."],
   },
   {
     title: "Co-founder & Full Stack Engineer",
