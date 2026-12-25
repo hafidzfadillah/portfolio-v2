@@ -6,8 +6,8 @@
     "lastName": "Fadillah",
     "title": "Software Engineer",
     "experience": "4+ years",
-    "tagline": "I take over live systems and make them stable and easy to extend. Android and Flutter roots, now full stack.",
-    "description": "Hafidz Fadillah is a software engineer who takes over live apps and makes them stable. Flutter, Android, Next.js and Go. See selected work or download the CV.",
+    "tagline": "I build mobile and web apps, mostly with Flutter and Next.js. I started in Android, and now work on the backend too.",
+    "description": "Hafidz Fadillah is a software engineer in Bandung who builds mobile and web apps with Flutter, Next.js and Go. See selected work or download the CV.",
     "photo": {
       "src": "/images/hafidz.webp",
       "alt": "Hafidz Fadillah standing on the pitch of a football stadium"
@@ -146,7 +146,7 @@
     {
       "id": "yamaha",
       "title": "Yamaha E-Catalogue",
-      "label": "PT GITS Indonesia · Intern · Mar - May 2025",
+      "label": "PT GITS Indonesia · Intern · Feb - May 2025",
       "summary": [
         "The Yamaha motorcycle catalogue app, built in FlutterFlow by an Agile team at PT GITS Indonesia. It has an interactive product display, spec comparison and offline mode."
       ],
@@ -189,17 +189,25 @@
       ]
     },
     {
-      "title": "Co-founder & Full Stack Engineer",
+      "title": "Co-founder & Product Manager",
       "company": "BinaBola",
-      "period": "Late 2024 - Present",
+      "period": "Jan 2026 - Present",
       "notes": [
-        "Full time until Feb 2025, part time since Mar 2025."
+        "Part time. I also still build features across the Go backend, the internal CMS and the public site."
+      ]
+    },
+    {
+      "title": "Co-founder & CTO",
+      "company": "BinaBola",
+      "period": "Late 2024 - Dec 2025",
+      "notes": [
+        "Full time until Feb 2025, then part time."
       ]
     },
     {
       "title": "Mobile Engineer (Intern)",
       "company": "PT GITS Indonesia",
-      "period": "Mar - May 2025",
+      "period": "Feb - May 2025",
       "notes": [
         "Worked on the Yamaha catalogue app in FlutterFlow."
       ]

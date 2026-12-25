@@ -132,7 +132,7 @@ export function Contact() {
       <Split
         statement={
           <p className={statementClass}>
-            Have a live app that needs to be stable, or a role to fill? Email me a few lines about it, or download the CV.
+            Have a project or a role in mind? Send me an email, or download the CV.
           </p>
         }
       >
